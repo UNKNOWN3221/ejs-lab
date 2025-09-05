@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= category[0].toUpperCase() + category.slice(1) %> Menu</title>
+</head>
+<body>
+    <%- include('./partials/nav.ejs') %>
+
+     <h1><%= category[0].toUpperCase() + category.slice(1) %> Menu</h1>
+    <% menuItems.forEach(element => { %>
+        <h2><%= element.name %></h2>
+        <p>Price: $<%= element.price %></p>
+        <p>Rating: <%= element.rating %></p>
+        <p><%= element.details %></p>
+    <% }) %>
+</body>
+</html>

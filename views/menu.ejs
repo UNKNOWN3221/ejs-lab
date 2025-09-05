@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu</title>
+</head>
+<body>
+    <%- include('./partials/nav.ejs') %>
+    <h1>Full Menu</h1>
+    <% menu.forEach(plate => { %>
+     <h2><%= plate.name %></h2>
+     <p>price: <%= plate.price %></p>
+     <p>Rating: <%= plate.rating %></p>
+     <p><%= plate.details %></p>
+    <% }) %>
+</body>
+</html>
